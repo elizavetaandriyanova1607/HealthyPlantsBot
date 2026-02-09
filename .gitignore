@@ -1,0 +1,5 @@
+dataset/
+runs/
+test_images/
+.venv/
+__pycache__/
